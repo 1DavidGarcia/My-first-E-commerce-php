@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Asistente Virtual</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      background-color: #121212;
+      color: #fff;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Bienvenido a Sky Rent a Car</h1>
+  <p>¿Necesitas ayuda? Nuestro asistente virtual está listo para ayudarte.</p>
+
+  <!-- Chatbot de Dialogflow -->
+  <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+  <df-messenger
+    intent="WELCOME"
+    chat-title="Asistente Virtual"
+    agent-id="e9cd8eb2-97a8-4fee-8811-d26b411ab1a1"
+    language-code="es"
+    chat-icon="https://cdn-icons-png.flaticon.com/512/4712/4712035.png"
+    user-id="cliente_actual"
+    wait-open
+    theme="dark">
+  </df-messenger>
+
+</body>
+</html>
